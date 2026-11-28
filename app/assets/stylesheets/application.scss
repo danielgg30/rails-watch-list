@@ -10,3 +10,57 @@
 // Your CSS partials
 @import "components/index";
 @import "pages/index";
+
+.banner {
+  background: linear-gradient(135deg, #000000, #650d18);
+  height: 450px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+}
+
+.banner h1 {
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.movie-list-card {
+  background: linear-gradient(135deg, #222222, #650d18);
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 26px;
+  font-weight: bold;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.movie-list-card:hover {
+  opacity: 0.85;
+}
+
+.banner h1 {
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.movie-list-card {
+  background: linear-gradient(135deg, #222222, #650d18);
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 26px;
+  font-weight: bold;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.movie-list-card:hover {
+  opacity: 0.85;
+}
