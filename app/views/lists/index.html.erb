@@ -13,6 +13,10 @@
       <div class="col-md-4 mb-4">
         <%= link_to list_path(list), class: "text-decoration-none" do %>
           <div class="movie-list-card">
+            <% if list.photo.attached? %>
+              <%= image_tag list.photo, class: "img-fluid rounded" %>
+            <% end %>
+
             <%= list.name %>
           </div>
         <% end %>
